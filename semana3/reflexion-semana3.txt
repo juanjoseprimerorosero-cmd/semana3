@@ -1,0 +1,10 @@
+El uso de Git y el registro de cambios actúan como la máquina del tiempo y la bitácora indispensable de un proyecto.
+En el desarrollo de software, el caos acecha en cada modificación, y programar sin un historial claro es avanzar a ciegas.
+Esta práctica no solo salva al equipo de perder horas buscando el origen exacto de un error inesperado,
+sino que transforma el código en un documento vivo que narra la evolución y lógica de cada decisión tomada.
+
+Además, fomenta una cultura de colaboración transparente, donde el trabajo de todos se integra sin pisarse los cables.
+Mantener este orden refleja madurez profesional y transforma la incertidumbre del "ayer funcionaba" en certezas técnicas.
+
+Así, la terminal deja de ser una simple herramienta técnica para convertirse en el pilar de la confianza colectiva.
+Un proyecto sin memoria no solo arriesga su estabilidad, sino que está condenado a repetir sus propios fallos.

@@ -1,0 +1,15 @@
+1. Repositorio
+Es el espacio virtual o "carpeta inteligente" donde se almacena todo tu proyecto de software, junto con el historial completo de sus modificaciones
+Funciona como la base de datos central de Git,permitiendo que el sistema rastree cada archivo y que múltiples
+personas colaboren en el mismo código sin perder el hilo de su evolución.
+
+
+2. Commit
+Es una captura de pantalla o un "punto de guardado" del estado de tus archivos en un momento específico, el cual siempre va acompañado de un mensaje descriptivo.
+Al hacer un commit, congelas tus cambios en el historial local de tu computadora, creando un punto derestauración seguro
+al quepuedes regresar en el futuro si algo se rompe.
+
+3. Push
+Es la acción de subir y enviar los commits que has guardado localmente en tu computadora hacia el repositorio remoto
+que está alojado en internet (como GitHub o GitLab). Gracias a este comando, tu trabajo deja de ser puramente privado y se comparte
+con el resto del equipo, actualizando el proyecto principal con tus nuevas implementaciones.
